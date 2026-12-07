@@ -38,7 +38,7 @@ Aplicación de escritorio de noticias desarrollada en **JavaFX** con base de dat
 ![Detalle de la noticia](ProjectCapture/Noticias-Todos-Seleccion-Item.png)
 
 ### Botón deshabilitado (noticia ya favorita)
-![Botón deshabilitado (noticia ya favorita)](ProjectCapture/Noticias-Todos-disabled-Item.png)
+![Botón deshabilitado (noticia ya favorita)](ProjectCapture/Noticias-Todos-disabled-item.png)
 
 ### Noticias favoritas Sin Seleccionar
 ![Noticias favoritas Sin Seleccionar](ProjectCapture/Noticias-Favorite-Sin-Seleccion.png)
